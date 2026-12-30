@@ -28,7 +28,7 @@ pandas==3.1.0
 pillow==13.0.0
 pluggy==1.7.0
 protobuf==7.36.2
-pyarrow==26.0.0
+pyarrow==26.0.1
 pydeck==0.9.3
 Pygments==2.21.0
 pyparsing==3.3.3
